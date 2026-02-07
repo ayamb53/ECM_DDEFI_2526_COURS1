@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-df= pd.read_pickle("services-2024.pkl") 
+df= pd.read_csv("services-2024.csv") 
 
 print("\nShape du dataset :")
 print(df.shape)
